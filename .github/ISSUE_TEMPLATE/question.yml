@@ -1,0 +1,166 @@
+name: ❓ Question
+description: Ask a question about Viduli Cloud or get help with usage
+title: "[Question]: "
+labels: ["type:question", "status:investigating"]
+assignees: []
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for your question! We're here to help you get the most out of Viduli Cloud. Please provide as much context as possible so we can give you the best answer.
+
+  - type: checkboxes
+    id: prerequisites
+    attributes:
+      label: Prerequisites
+      description: Please confirm you have completed these steps before asking your question.
+      options:
+        - label: I have searched existing issues to see if my question has been answered already
+          required: true
+        - label: I have checked the [documentation](https://viduli.io/docs) for an answer
+          required: true
+        - label: I have tried to find a solution through other support channels (Discord, etc.)
+          required: false
+
+  - type: dropdown
+    id: question-category
+    attributes:
+      label: Question Category
+      description: What category does your question fall into?
+      options:
+        - Getting Started
+        - Account & Billing
+        - Deployment & Configuration
+        - API & Integration
+        - Troubleshooting
+        - Best Practices
+        - Feature Usage
+        - Performance & Optimization
+        - Security
+        - General Usage
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: question
+    attributes:
+      label: Your Question
+      description: What would you like to know? Be as specific as possible.
+      placeholder: |
+        Ask your question clearly and concisely. Include:
+        - What you're trying to accomplish
+        - What you've tried so far
+        - What specific information you need
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Context & Background
+      description: Provide context about your situation, project, or use case.
+      placeholder: |
+        Help us understand your situation:
+        - What type of project are you working on?
+        - What is your experience level with Viduli Cloud?
+        - What have you already tried?
+        - Are there any constraints or requirements?
+    validations:
+      required: true
+
+  - type: dropdown
+    id: experience-level
+    attributes:
+      label: Experience Level
+      description: How would you describe your experience with Viduli Cloud?
+      options:
+        - Complete Beginner (Just getting started)
+        - Beginner (Some basic usage)
+        - Intermediate (Regular user, familiar with core features)
+        - Advanced (Experienced user, using complex features)
+        - Expert (Deep knowledge, helping others)
+    validations:
+      required: true
+
+  - type: textarea
+    id: current-setup
+    attributes:
+      label: Current Setup
+      description: Describe your current Viduli Cloud setup or configuration (if relevant).
+      placeholder: |
+        If relevant to your question, describe:
+        - Your current Viduli Cloud plan/tier
+        - Technologies/frameworks you're using
+        - Deployment configuration
+        - Integration setup
+        - Team size/structure
+
+  - type: textarea
+    id: attempted-solutions
+    attributes:
+      label: What Have You Tried?
+      description: What solutions or approaches have you already attempted?
+      placeholder: |
+        List what you've already tried:
+        - Documentation sections you've read
+        - Commands or configurations you've tested
+        - Workarounds you've attempted
+        - External resources you've consulted
+
+  - type: textarea
+    id: expected-outcome
+    attributes:
+      label: Expected Outcome
+      description: What outcome or result are you hoping to achieve?
+      placeholder: |
+        Describe what you want to accomplish:
+        - What should happen when you're successful?
+        - What metrics or indicators will show success?
+        - Are there any specific requirements or constraints?
+
+  - type: dropdown
+    id: urgency
+    attributes:
+      label: Urgency
+      description: How urgent is getting an answer to this question?
+      options:
+        - Low (Curious to learn, no immediate deadline)
+        - Medium (Would help with current work, flexible timeline)
+        - High (Needed for current project, some time pressure)
+        - Critical (Blocking work, urgent deadline)
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional-info
+    attributes:
+      label: Additional Information
+      description: Any other relevant information, screenshots, or examples.
+      placeholder: |
+        Include any additional helpful information:
+        - Screenshots or error messages
+        - Code snippets or configuration files
+        - Links to related resources
+        - Examples from other tools or platforms
+
+  - type: checkboxes
+    id: follow-up
+    attributes:
+      label: Follow-up
+      description: How would you like to handle follow-up questions or clarifications?
+      options:
+        - label: I'm available for follow-up questions to clarify my needs
+        - label: I can provide additional information if needed
+        - label: I'm interested in contributing back if I find a solution
+        - label: I'd like to help others with similar questions in the future
+
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Code of Conduct
+      description: By submitting this issue, you agree to follow our Code of Conduct.
+      options:
+        - label: I agree to follow this project's Code of Conduct
+          required: true

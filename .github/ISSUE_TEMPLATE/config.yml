@@ -1,0 +1,14 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 📖 Documentation
+    url: https://viduli.io/docs
+    about: Check our comprehensive documentation for guides, tutorials, and API references
+  - name: 💬 Community Discord
+    url: https://discord.gg/viduli
+    about: Join our Discord community for real-time discussions and community support
+  - name: 📧 Support Email
+    url: mailto:support@viduli.io
+    about: Contact our support team directly for account-specific issues or urgent matters
+  - name: 🔒 Security Issues
+    url: mailto:security@viduli.io
+    about: Report security vulnerabilities privately to our security team

@@ -1,0 +1,167 @@
+name: 📚 Documentation Issue
+description: Report problems with documentation or suggest improvements
+title: "[Docs]: "
+labels: ["type:documentation", "status:investigating"]
+assignees: []
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping us improve our documentation! Clear and accurate documentation is essential for a great user experience.
+
+  - type: checkboxes
+    id: prerequisites
+    attributes:
+      label: Prerequisites
+      description: Please confirm you have completed these steps before submitting this documentation issue.
+      options:
+        - label: I have searched existing issues to ensure this documentation issue hasn't been reported already
+          required: true
+        - label: I have reviewed the current [documentation](https://viduli.io/docs) thoroughly
+          required: true
+
+  - type: dropdown
+    id: issue-type
+    attributes:
+      label: Documentation Issue Type
+      description: What type of documentation issue are you reporting?
+      options:
+        - Incorrect Information
+        - Missing Information
+        - Unclear/Confusing Content
+        - Outdated Content
+        - Broken Links
+        - Formatting Issues
+        - Missing Examples
+        - Improvement Suggestion
+        - New Documentation Request
+    validations:
+      required: true
+
+  - type: textarea
+    id: documentation-url
+    attributes:
+      label: Documentation URL
+      description: Please provide the URL of the documentation page with the issue.
+      placeholder: https://viduli.io/docs/path/to/page
+    validations:
+      required: true
+
+  - type: textarea
+    id: issue-description
+    attributes:
+      label: Issue Description
+      description: Clearly describe the documentation issue you've encountered.
+      placeholder: |
+        Describe what's wrong with the current documentation:
+        - What information is incorrect, missing, or unclear?
+        - What specific section or content is problematic?
+        - How does this affect users trying to follow the documentation?
+    validations:
+      required: true
+
+  - type: textarea
+    id: current-content
+    attributes:
+      label: Current Content
+      description: Copy the current problematic content here (if applicable).
+      placeholder: |
+        Copy and paste the current documentation content that has issues.
+        Use quotes or code blocks to clearly identify the problematic text.
+      render: text
+
+  - type: textarea
+    id: suggested-improvement
+    attributes:
+      label: Suggested Improvement
+      description: How do you think this documentation should be improved?
+      placeholder: |
+        Provide your suggestions for improvement:
+        - What should be added, removed, or changed?
+        - How would you rewrite the problematic section?
+        - What examples or clarifications would be helpful?
+    validations:
+      required: true
+
+  - type: dropdown
+    id: user-level
+    attributes:
+      label: Target User Level
+      description: What level of user would this documentation improvement help?
+      options:
+        - Beginner (New to Viduli Cloud)
+        - Intermediate (Some experience with Viduli Cloud)
+        - Advanced (Experienced user)
+        - Developer/Technical (API/SDK documentation)
+        - All Users
+    validations:
+      required: true
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: What were you trying to accomplish when you encountered this issue?
+      placeholder: |
+        Describe the task or goal you were working on:
+        - What were you trying to learn or do?
+        - What steps led you to this documentation?
+        - How did the documentation issue prevent you from completing your task?
+
+  - type: textarea
+    id: examples
+    attributes:
+      label: Examples/Screenshots
+      description: Provide examples, screenshots, or additional context if helpful.
+      placeholder: |
+        Include any helpful examples:
+        - Screenshots of confusing UI elements
+        - Code examples that don't work
+        - Comparisons with other documentation
+        - Links to related resources
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      description: How important is fixing this documentation issue?
+      options:
+        - Critical (Prevents users from completing essential tasks)
+        - High (Causes significant confusion or delays)
+        - Medium (Helpful improvement, moderate impact)
+        - Low (Minor improvement, low impact)
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: contribution
+    attributes:
+      label: Contribution
+      description: Would you be willing to help improve this documentation?
+      options:
+        - label: I would be willing to submit a pull request with improvements
+        - label: I can help review proposed changes
+        - label: I can provide additional examples or use cases
+        - label: I'm only reporting the issue
+
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional Context
+      description: Add any other context about this documentation issue.
+      placeholder: |
+        Include any additional information:
+        - Related documentation pages that might need updates
+        - User feedback you've received
+        - Similar issues in other sections
+        - References to external resources
+
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Code of Conduct
+      description: By submitting this issue, you agree to follow our Code of Conduct.
+      options:
+        - label: I agree to follow this project's Code of Conduct
+          required: true

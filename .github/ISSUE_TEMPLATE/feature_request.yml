@@ -1,0 +1,176 @@
+name: ✨ Feature Request
+description: Suggest a new feature or improvement for Viduli Cloud
+title: "[Feature]: "
+labels: ["type:feature", "status:investigating"]
+assignees: []
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for suggesting a new feature! We appreciate your input in making Viduli Cloud better. Please provide as much detail as possible to help us understand your request.
+
+  - type: checkboxes
+    id: prerequisites
+    attributes:
+      label: Prerequisites
+      description: Please confirm you have completed these steps before submitting the feature request.
+      options:
+        - label: I have searched existing issues to ensure this feature hasn't been requested already
+          required: true
+        - label: I have checked the [documentation](https://viduli.io/docs) to confirm this feature doesn't already exist
+          required: true
+        - label: I believe this feature would benefit the broader Viduli Cloud community
+          required: true
+
+  - type: textarea
+    id: feature-summary
+    attributes:
+      label: Feature Summary
+      description: A brief, clear summary of the feature you'd like to see implemented.
+      placeholder: Provide a one-sentence summary of the proposed feature.
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem-description
+    attributes:
+      label: Problem Description
+      description: What problem does this feature solve? What pain point are you experiencing?
+      placeholder: |
+        Describe the problem or limitation you're facing that this feature would address.
+        Example: "As a developer, I find it difficult to..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed-solution
+    attributes:
+      label: Proposed Solution
+      description: Describe your ideal solution to the problem.
+      placeholder: |
+        Clearly describe how you envision this feature working.
+        Include specific functionality, user interface elements, or workflows if applicable.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternative-solutions
+    attributes:
+      label: Alternative Solutions
+      description: Have you considered any alternative solutions or workarounds?
+      placeholder: |
+        Describe any alternative solutions you've considered.
+        Include current workarounds you're using, if any.
+
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      description: Which part of Viduli Cloud would this feature affect?
+      options:
+        - Frontend (Web Interface)
+        - Backend (Server/API)
+        - Deployment
+        - Monitoring
+        - Documentation
+        - CLI/SDK
+        - Integration
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      description: How important is this feature to you?
+      options:
+        - Critical (Blocking my work, urgent need)
+        - High (Important for productivity, would use frequently)
+        - Medium (Would be helpful, occasional use)
+        - Low (Nice to have, rarely needed)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: user-type
+    attributes:
+      label: User Type
+      description: What type of user would primarily benefit from this feature?
+      options:
+        - Individual Developer
+        - Team Lead/Manager
+        - DevOps Engineer
+        - System Administrator
+        - End User
+        - All Users
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: use-cases
+    attributes:
+      label: Use Cases
+      description: Provide specific use cases or scenarios where this feature would be valuable.
+      placeholder: |
+        List 2-3 specific scenarios where this feature would be used:
+        1. When deploying a new application...
+        2. During team collaboration...
+        3. While monitoring system performance...
+    validations:
+      required: true
+
+  - type: textarea
+    id: mockups-examples
+    attributes:
+      label: Mockups/Examples
+      description: If applicable, provide mockups, wireframes, or examples from other tools.
+      placeholder: |
+        Share any visual mockups, wireframes, or links to similar features in other tools.
+        You can drag and drop images here or paste URLs.
+
+  - type: textarea
+    id: technical-considerations
+    attributes:
+      label: Technical Considerations
+      description: Are there any technical aspects, constraints, or dependencies to consider?
+      placeholder: |
+        Mention any technical details that might be relevant:
+        - Integration requirements
+        - Performance considerations
+        - Security implications
+        - Compatibility concerns
+
+  - type: checkboxes
+    id: implementation-help
+    attributes:
+      label: Implementation
+      description: Would you be interested in helping implement this feature?
+      options:
+        - label: I would be willing to contribute to the implementation
+        - label: I can help with testing and feedback
+        - label: I can provide additional requirements/specifications
+        - label: I'm only requesting the feature
+
+  - type: textarea
+    id: additional-context
+    attributes:
+      label: Additional Context
+      description: Add any other context, links, or information about the feature request.
+      placeholder: |
+        Include any additional information that might be helpful:
+        - Links to related discussions
+        - References to similar features in other tools
+        - Market research or user feedback
+        - Business justification
+
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Code of Conduct
+      description: By submitting this issue, you agree to follow our Code of Conduct.
+      options:
+        - label: I agree to follow this project's Code of Conduct
+          required: true
